@@ -1,0 +1,19 @@
+{
+  "id": "./",
+  "name": "Ricochete Estelar",
+  "short_name": "Ricochete",
+  "description": "Um planeta por fase. Arraste o herói, ricocheteie as esferas e enfrente o chefe.",
+  "lang": "pt-BR",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0a0a0f",
+  "theme_color": "#0d0d11",
+  "categories": ["games"],
+  "icons": [
+    { "src": "assets/icone-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "assets/icone-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "assets/icone-recorte.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
