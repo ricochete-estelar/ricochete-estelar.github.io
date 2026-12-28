@@ -1,4 +1,4 @@
-# Ricochete Estelar
+# Worldgrave
 
 Jogue em https://ricochete-estelar.github.io/
 
